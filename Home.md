@@ -88,6 +88,7 @@ Silver - #ECEAD3
 Light turquoise - #C9DCAF
 Lilac - #BF9E86
 
+
 ***
 
 ### 4.2. Font
@@ -98,7 +99,6 @@ Normal text - Drive-In, Size = 11
 ***
 
 ### 4.3. UI Component
-
 
 
 
