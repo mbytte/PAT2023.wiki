@@ -129,6 +129,7 @@ Hard disk Space: Minimum 2 GB
 Windows 7 Professional (and later versions) Operating System
 Java 15 or later versions
 Netbeans 12 or later versions
+
 **7.2.2 Hardware**
 Processor: 1.90GHz or faster
 RAM: minimum 4.00 GB
